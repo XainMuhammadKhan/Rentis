@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18313202812",
+    "project_id": "rentis-123",
+    "storage_bucket": "rentis-123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18313202812:android:80b44c35c7b85b137f4df9",
+        "android_client_info": {
+          "package_name": "com.example.rentis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZcYFaI1WFcXM_NvgoQu02c0WyqLyNEDk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
